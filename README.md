@@ -1,5 +1,3 @@
-# DuckDB-and-BigQuery-Bachelorarbeit-Code
-
 # DuckDB and BigQuery Benchmark Code
 
 This repository contains the code used for the experiments in my bachelor thesis.
