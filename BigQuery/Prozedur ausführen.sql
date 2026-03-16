@@ -1,0 +1,1 @@
+CALL `bachelorarbeit-477819.benchmark.run_tpch`('tpch_sf100');
